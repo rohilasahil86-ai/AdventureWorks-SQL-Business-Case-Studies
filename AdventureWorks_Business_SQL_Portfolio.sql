@@ -104,7 +104,7 @@
 -- INNER JOIN adventureworks_customer c ON s.CustomerKey = c.CustomerKey 
 -- GROUP BY c.CustomerKey, c.FirstName, c.LastName ORDER BY TotalQuantity DESC LIMIT 5;
 
--- 26. Display all customers with their first name and last name using a CTE.
+-- 26. Display all products with their product name and price using a CTE.
 -- WITH ProductDetails AS(SELECT ProductKey, ProductName, ProductPrice FROM adventureworks_products)
 -- SELECT * FROM ProductDetails;
 
@@ -129,8 +129,8 @@
 
 -- 31. Find the highest-priced product from each product color. If two or more products have the same
 -- highest price within a color, assign them the same rank and display all of them.
--- select productname, productcolor, productprice , dense_rank() over(partition by ProductColor order by productprice)
--- as  Price_Rank from adventureworks_products 
+-- select productname, productcolor, productprice , dense_rank() over(partition by ProductColor order by productprice desc)
+-- as Price_Rank from adventureworks_products 
 
 -- 32. For each customer, show the current order quantity along with the previous order quantity.
 -- SELECT CustomerKey, OrderDate, OrderQuantity, LAG(OrderQuantity) OVER 
@@ -151,8 +151,8 @@
 -- FROM CustomerSales cs INNER JOIN adventureworks_customer c ON cs.CustomerKey = c.CustomerKey
 -- ORDER BY cs.TotalQuantity DESC;
 
--- 35. Find the highest-priced product from each product color.
--- Classify customers as High Buyer, Medium Buyer, or Low Buyer based on their total purchased quantity.
+-- 35.-- 35. Display each customer's purchased products and classify them as
+-- High Buyer, Medium Buyer, or Low Buyer based on their total purchased quantity.
 -- WITH CustomerSales AS( SELECT CustomerKey, ProductKey, SUM(OrderQuantity) AS TotalQuantity
 -- FROM adventureworks_sales GROUP BY CustomerKey, ProductKey)
 -- SELECT c.FirstName, c.LastName, p.ProductName, cs.TotalQuantity,

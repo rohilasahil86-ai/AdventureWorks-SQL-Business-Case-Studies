@@ -1,6 +1,8 @@
 # 📊 AdventureWorks SQL Business Case Studies
 
-A collection of 35 business-oriented SQL case studies** built using the **AdventureWorks** database. This repository demonstrates practical SQL skills through real business scenarios involving sales analysis, customer insights, product reporting, and data exploration.
+# AdventureWorks SQL Business Case Studies
+
+A collection of **35 business-oriented SQL case studies** built using the AdventureWorks dataset. This project demonstrates practical SQL skills by solving real-world business problems related to sales, customers, products, and business reporting.
 
 ---
 
@@ -10,9 +12,9 @@ The objective of this project is to solve real business problems using SQL while
 
 ---
 
-# 🗄️ Database
+## 🗄️ Dataset
 
-* AdventureWorks
+This project uses the AdventureWorks sample dataset for SQL-based business analysis.
 
 ---
 
@@ -65,16 +67,22 @@ This project includes business scenarios such as:
 * AdventureWorks Database
 
 ---
-
-# 📁 Repository Structure
+## 📁 Repository Structure
 
 ```text
 AdventureWorks-SQL-Business-Case-Studies
 │
+├── data/
+│   ├── AdventureWorks_Customer.csv
+│   ├── AdventureWorks_Product_Categories.csv
+│   ├── AdventureWorks_Product_Subcategories.csv
+│   ├── AdventureWorks_Products.csv
+│   ├── AdventureWorks_Territories.csv
+│   └── Sales.xlsx
+│
 ├── AdventureWorks_Business_SQL_Portfolio.sql
 ├── README.md
-├── screenshots/
-└── assets/
+└── Images/
 ```
 
 ---
@@ -93,17 +101,41 @@ AdventureWorks-SQL-Business-Case-Studies
 
 ---
 
-# ▶️ How to Run
+## ▶️ How to Run
 
-1. Open MySQL Workbench.
-2. Import the AdventureWorks database.
+1. Download or clone this repository.
+2. Import the provided AdventureWorks dataset into MySQL.
 3. Open `AdventureWorks_Business_SQL_Portfolio.sql`.
-4. Execute the queries.
+4. Execute the queries in MySQL Workbench.
 
 ---
 
-# 👨‍💻 Author
+## 📸 Project Screenshots
 
-**Sahil**
+### 1. Product, Subcategory & Category Mapping (INNER JOIN)
 
-Aspiring Junior Data Scientist
+![Product Category Join](Images/query17_product_category_join.png)
+
+---
+
+### 2. Top 5 Customers by Total Purchase Quantity
+
+![Top Customers](Images/query25_top_customers.png)
+
+---
+
+### 3. Product Ranking using DENSE_RANK()
+
+![Dense Rank](Images/query31_dense_rank.png)
+
+---
+
+### 4. Previous Order Quantity using LAG()
+
+![LAG Function](Images/query32_lag_function.png)
+
+---
+
+### 5. Customer Classification using CTE & CASE
+
+![Customer Classification](Images/query34_customer_classification.png)
