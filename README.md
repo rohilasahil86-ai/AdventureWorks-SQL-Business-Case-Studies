@@ -1,6 +1,6 @@
 # 📊 AdventureWorks SQL Business Case Studies
 
-A collection of **35 business-oriented SQL case studies** built using the **AdventureWorks** database. This repository demonstrates practical SQL skills through real business scenarios involving sales analysis, customer insights, product reporting, and data exploration.
+A collection of 35 business-oriented SQL case studies** built using the **AdventureWorks** database. This repository demonstrates practical SQL skills through real business scenarios involving sales analysis, customer insights, product reporting, and data exploration.
 
 ---
 

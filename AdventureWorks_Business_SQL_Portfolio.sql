@@ -151,7 +151,7 @@
 -- FROM CustomerSales cs INNER JOIN adventureworks_customer c ON cs.CustomerKey = c.CustomerKey
 -- ORDER BY cs.TotalQuantity DESC;
 
--- 35. Display each customer's total purchased quantity along with their category name. 
+-- 35. Find the highest-priced product from each product color.
 -- Classify customers as High Buyer, Medium Buyer, or Low Buyer based on their total purchased quantity.
 -- WITH CustomerSales AS( SELECT CustomerKey, ProductKey, SUM(OrderQuantity) AS TotalQuantity
 -- FROM adventureworks_sales GROUP BY CustomerKey, ProductKey)
